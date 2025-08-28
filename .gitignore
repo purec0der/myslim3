@@ -1,0 +1,11 @@
+
+# composer
+vendor/
+
+# config
+.env
+
+# vue
+public/index.html
+public/vite.svg
+public/assets/*
